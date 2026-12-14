@@ -4,7 +4,7 @@
   "author": "Louis Poirier",
   "license": "MIT",
   "private": true,
-  "packageManager": "pnpm@12.15.0",
+  "packageManager": "pnpm@12.29.0",
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
